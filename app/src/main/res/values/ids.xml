@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="hotCoffeeButton" type="id"/>
+    <item name="coldCoffeeButton" type="id"/>
+    <item name="snacksButton" type="id"/>
+</resources>

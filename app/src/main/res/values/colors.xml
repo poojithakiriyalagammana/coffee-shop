@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (60%) - Main brown coffee theme -->
+    <color name="primary_brown">#6F4E37</color>
+    <color name="primary_dark_brown">#5D4037</color>
+    <color name="primary_light_brown">#8D6E63</color>
+
+    <!-- Secondary Colors (30%) - Cream and beige tones -->
+    <color name="secondary_cream">#F5E6D3</color>
+    <color name="secondary_beige">#E0C097</color>
+    <color name="secondary_light_cream">#FFF8E1</color>
+
+    <!-- Accent Colors (10%) - Orange for highlights -->
+    <color name="accent_orange">#FF6F00</color>
+    <color name="accent_dark_orange">#E65100</color>
+    <color name="accent_light_orange">#FFB74D</color>
+
+    <!-- FIXED: Added missing theme colors -->
+    <color name="coffeeBrown">#6F4E37</color>
+    <color name="coffeeDark">#5D4037</color>
+    <color name="coffeeCream">#F5E6D3</color>
+    <color name="coffeeAccent">#FF6F00</color>
+
+    <!-- Additional Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#424242</color>
+    <color name="red_error">#F44336</color>
+    <color name="green_success">#4CAF50</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoffeeFresh</string>
+
+    <!-- Common Strings -->
+    <string name="welcome">Welcome to CoffeeFresh</string>
+    <string name="tagline">Freshly brewed, delivered to you</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_up_here">Sign up here</string>
+    <string name="login_here">Login here</string>
+
+    <!-- Home Screen -->
+    <string name="good_morning">Good Morning!</string>
+    <string name="search_coffee">Search for coffee...</string>
+    <string name="categories">Categories</string>
+    <string name="hot_coffee">Hot Coffee</string>
+    <string name="cold_coffee">Cold Coffee</string>
+    <string name="snacks">Snacks</string>
+    <string name="popular_drinks">Popular Drinks</string>
+
+    <!-- Menu Items -->
+    <string name="espresso">Espresso</string>
+    <string name="latte">Latte</string>
+    <string name="cappuccino">Cappuccino</string>
+    <string name="americano">Americano</string>
+    <string name="iced_coffee">Iced Coffee</string>
+    <string name="frappuccino">Frappuccino</string>
+    <string name="croissant">Croissant</string>
+    <string name="muffin">Muffin</string>
+
+    <!-- Prices -->
+    <string name="price_espresso">$3.50</string>
+    <string name="price_latte">$4.50</string>
+    <string name="price_cappuccino">$4.00</string>
+    <string name="price_americano">$3.00</string>
+    <string name="price_iced_coffee">$3.75</string>
+    <string name="price_frappuccino">$5.50</string>
+    <string name="price_croissant">$2.50</string>
+    <string name="price_muffin">$3.25</string>
+
+    <!-- Cart -->
+    <string name="cart">Cart</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="remove">Remove</string>
+    <string name="total">Total</string>
+    <string name="checkout">Checkout</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    <string name="quantity_format">Qty: %d</string>
+
+    <!-- Order Confirmation -->
+    <string name="order_confirmed">Order Confirmed!</string>
+    <string name="order_success_message">Your order has been successfully placed. We\'ll prepare your coffee with love!</string>
+    <string name="order_number">Order #</string>
+    <string name="estimated_time">Estimated preparation time: 15-20 minutes</string>
+    <string name="back_to_home">Back to Home</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="menu">Menu</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+
+    <!-- Item Descriptions -->
+    <string name="espresso_desc">Strong and bold coffee shot</string>
+    <string name="latte_desc">Rich espresso with steamed milk</string>
+    <string name="cappuccino_desc">Espresso with steamed milk foam</string>
+    <string name="americano_desc">Espresso with hot water</string>
+    <string name="iced_coffee_desc">Cool and refreshing coffee</string>
+    <string name="frappuccino_desc">Blended iced coffee drink</string>
+    <string name="croissant_desc">Fresh buttery croissant</string>
+    <string name="muffin_desc">Delicious blueberry muffin</string>
+
+    <!-- Additional UI Strings -->
+    <string name="blended_iced_coffee">Blended iced coffee drink</string>
+    <string name="price">Price</string>
+    <string name="item_name">Item Name</string>
+    <string name="description">Description</string>
+    <string name="order_now">Order Now</string>
+    <string name="view_cart">View Cart</string>
+    <string name="coffee_menu">Coffee Menu</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="help">Help</string>
+    <string name="contact">Contact</string>
+</resources>
